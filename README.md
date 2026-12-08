@@ -6,8 +6,11 @@ Trabalho de análise e classificação de sinais de EEG do tipo **SSVEP** (*Stea
 
 | Notebook | Conteúdo | Abrir no Colab |
 |---|---|---|
-| `01_leitura_dos_dados.ipynb` | Estrutura dos dados e comparação entre os 4 participantes | [Abrir](https://colab.research.google.com/github/Nishidann/Trabalho-SSVEP/blob/main/01_leitura_dos_dados.ipynb) |
-| `02_preprocessamento.ipynb` | Conversão para o MNE, filtro passa-faixa e espectros no domínio da frequência | [Abrir](https://colab.research.google.com/github/Nishidann/Trabalho-SSVEP/blob/main/02_preprocessamento.ipynb) |
+| `01_leitura_dos_dados.ipynb` | Carregamento: estrutura dos dados e comparação entre os 4 participantes | [Abrir](https://colab.research.google.com/github/Nishidann/Trabalho-SSVEP/blob/main/01_leitura_dos_dados.ipynb) |
+| `02_preprocessamento.ipynb` | Pré-processamento: conversão para o MNE e filtro passa-faixa de 5 a 40 Hz | [Abrir](https://colab.research.google.com/github/Nishidann/Trabalho-SSVEP/blob/main/02_preprocessamento.ipynb) |
+| `03_comparacao_classes.ipynb` | Comparação visual das 7 luzes: espectros e espectrogramas | [Abrir](https://colab.research.google.com/github/Nishidann/Trabalho-SSVEP/blob/main/03_comparacao_classes.ipynb) |
+
+O arquivo `funcoes_ssvep.py` guarda as funções de preparação dos dados e de características, usadas a partir do notebook 03.
 
 ## Como rodar
 
