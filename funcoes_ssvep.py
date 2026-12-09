@@ -1,6 +1,6 @@
 """Funções do trabalho de SSVEP, as mesmas do notebook 04_caracteristicas.
 
-Os notebooks 03, 05 e 06 importam daqui a preparação dos dados e o cálculo das características."""
+Os notebooks 03 e 05 importam daqui a preparação dos dados e o cálculo das características."""
 import numpy as np
 import pandas as pd
 from scipy.io import loadmat
@@ -45,13 +45,12 @@ def cortar_janelas(epocas):
     return np.array(janelas), pd.DataFrame(origem)
 
 
-N_FFT = 10 * FS                               # completa com zeros até 10 s
-FREQS_FFT = np.fft.rfftfreq(N_FFT, 1 / FS)    # um ponto a cada 0,1 Hz
+FREQS_FFT = np.fft.rfftfreq(TAM, 1 / FS)    # um ponto a cada 0,25 Hz
 FAIXA = (FREQS_FFT >= 5) & (FREQS_FFT <= 40)
 
 
 def espectro(janelas):
-    return np.abs(np.fft.rfft(janelas * np.hanning(janelas.shape[1]), n=N_FFT, axis=1))
+    return np.abs(np.fft.rfft(janelas, axis=1))
 
 
 def indice(f):
